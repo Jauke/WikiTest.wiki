@@ -3,8 +3,8 @@ Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour
 
 **Documentation**  
 - - -  
-*    [Index des commandes](Liste descommandes)
-*    [Classes et modules](Classes et modules)
+*    [Index des commandes](Liste des commandes.md)
+*    [Classes et modules](Classes et modules.md)
 
 
 

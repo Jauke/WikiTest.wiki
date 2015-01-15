@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes en combat**  
+[Documentation](Home.md) > [Index des commandes](Liste des commandes.md) > **Commandes en combat**  
 - - -  
 #Commandes en combat
 Commandes d'informations en combat (en plus de la base de données). Uniquement valide en combat

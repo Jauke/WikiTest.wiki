@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes mathématiques et arithmétiques**  
+[Documentation](Home.md) > [Index des commandes](Liste des commandes.md) > **Commandes mathématiques et arithmétiques**  
 - - -  
 #Commandes mathématiques et arithmétiques
 Outils de traitement mathématiques un peu avancé

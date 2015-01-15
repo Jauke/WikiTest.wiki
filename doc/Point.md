@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home) > [Classes et modules](Classes et modules) > **Point**  
+[Documentation](Home.md) > [Classes et modules](Classes et modules.md) > **Point**  
 - - -  
 #Point
 Représente un point dans un plan cartésien

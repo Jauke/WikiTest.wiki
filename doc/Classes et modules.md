@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home) > **Classes et modules**  
+[Documentation](Home.md) > **Classes et modules**  
 - - -  
 *    [Array](Array)
 *    [Bitmap](Bitmap)

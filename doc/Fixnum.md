@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home) > [Classes et modules](Classes et modules) > **Fixnum**  
+[Documentation](Home.md) > [Classes et modules](Classes et modules.md) > **Fixnum**  
 - - -  
 #Fixnum
 Extension des entiers
