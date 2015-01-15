@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commandes systèmes**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes systèmes**  
 - - -  
 #Commandes systèmes
 Offre une collection d'informations sur le système

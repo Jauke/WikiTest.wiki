@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commandes de temps**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes de temps**  
 - - -  
 #Commandes de temps
 Commandes pour récupérer des informations sur la date et l'heure

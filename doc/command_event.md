@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commandes évènements**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes évènements**  
 - - -  
 #Commandes évènements
 Commandes relatives aux évènements

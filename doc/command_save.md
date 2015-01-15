@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commande de manipulation des sauvegardes**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commande de manipulation des sauvegardes**  
 - - -  
 #Commande de manipulation des sauvegardes
 Commandes pour gerer et naviguer entre les sauvegardes

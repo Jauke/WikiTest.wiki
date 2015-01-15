@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commandes relatives aux groupes**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes relatives aux groupes**  
 - - -  
 #Commandes relatives aux groupes
 Informations sur les groupes de monstres

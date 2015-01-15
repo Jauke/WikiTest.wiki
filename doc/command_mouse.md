@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste descommandes.md) > **Commandes de la souris**  
+[Documentation](Home) > [Index des commandes](Liste descommandes) > **Commandes de la souris**  
 - - -  
 #Commandes de la souris
 Commande relatives à la gestion de la souris
