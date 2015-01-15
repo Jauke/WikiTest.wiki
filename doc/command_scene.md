@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Documentation) > [Liste des commandes](Liste des commandes) > **Commande de navigation dans les scenes**  
+[Documentation](Home) > [Liste des commandes](Liste des commandes) > **Commande de navigation dans les scenes**  
 - - -  
 #Commande de navigation dans les scenes
 Commandes pour naviguer entre les scenes de jeu (et de systèmes)

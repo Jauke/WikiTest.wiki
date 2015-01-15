@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Documentation) > [Liste des commandes](Liste des commandes) > **Commandes relatives aux armures**  
+[Documentation](Home) > [Liste des commandes](Liste des commandes) > **Commandes relatives aux armures**  
 - - -  
 #Commandes relatives aux armures
 Commandes permettant de manipuler les armures

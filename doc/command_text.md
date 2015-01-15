@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Documentation) > [Liste des commandes](Liste des commandes) > **Commandes d'affichage de textes**  
+[Documentation](Home) > [Liste des commandes](Liste des commandes) > **Commandes d'affichage de textes**  
 - - -  
 #Commandes d'affichage de textes
 Commandes pour afficher du texte à l'écran, les textes sont référencés par des ID's, comme les images.
