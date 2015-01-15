@@ -1,7 +1,7 @@
 #RME : RPG Maker Extender
 Outil d'extension de RPG Maker (les objets étendus ne sont documentés que pour les ajouts.)
 
-[Documentation](Home.md) > [Index des commandes](Liste des commandes.md) > **Informations cartes**  
+[Documentation](Documentation) > [Liste des commandes](Liste des commandes) > **Informations cartes**  
 - - -  
 #Informations cartes
 Commandes relatives aux informations des cartes
